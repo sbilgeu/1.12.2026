@@ -156,3 +156,30 @@ let childElement = document.getElementById('child')
 let parentElement = childElement.parentNode
 
 console.log(parentElement); //output: <div id='parent'> ... </div>
+
+
+
+//8.12.2026
+
+//selecting an element by its ID
+let benimButonumdur = document.getElementById('benimButonum')
+
+//Adding a click event listener
+benimButonumdur.addEventListener('click', function(event){
+    console.log('button clicked!', event)
+})
+
+//function countRabbits() {
+//    for(let i=1; i<3; i++) {
+//        alert('Rabbit number' + i)
+//    }
+//}
+
+
+let countRabbits = document.getElementById('tavşan')
+
+countRabbits.addEventListener('click', function(event){
+    for(let i=1; i<3; i++){
+        alert('Rabbit number' + i)
+    }
+})
