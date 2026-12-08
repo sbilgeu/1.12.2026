@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="selin.css">
+    <style>
+        .newDiv {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+<div id="myElement">
+    <p>This is some intial content</p>
+
+    <!-- html içine not düşüyorum -->
+</div>
+
+<img id="myImage" src="img01.png" alt="Initial Image"> 
+<!-- alt görme engellilere okunan yazı-->
+
+<button onclick="changeImageSource()">Change Image Source</button>
+
+
+<p id="myParagraph">This is a paragraph</p>
+<button onclick="addItalic()">Add Italic</button>
+
+
+<div id="parent">
+    <p id="child">This is a child paragraph</p>
+</div>
+
+
+
+<button onclick="createNewDiv()">Create New Div</button>
+
+
+
+
+<script src="selin.js"></script>
+
+<script>
+    //Selecting the element by ID
+    let myElement = document.getElementById('myElement')
+
+    //Modifying the content with inerHTML
+    myElement.innerHTML = '<p>New content added with innerHTML!</p>'
+
+    function changeImageSource(){
+        //Selecting the image element by ID
+        let myImage = document.getElementById('myImage')
+
+        //new source for the ımage
+        let newImageSource = 'img02.png'
+
+        //Using setAttribue to chane the src attribute
+        myImage.setAttribute('src', newImageSource)
+
+        //you can also use setAttribute to add or update other attributes
+        //For example, setting a new alt attribute
+        myImage.setAttribute('alt','New Image Alt Text')
+    }
+
+
+    function createNewDiv() {
+        //create a new div element
+        let newDiv = document.createElement('div')
+
+        //adding a class to the new div
+        newDiv.classList.add('newDiv')
+
+        //Setting content for the new div
+        newDiv.textContent = 'This is a dynamically created div!'
+
+        //Appending the new div to the body of the document
+        document.body.appendChild(newDiv)
+    }
+
+</script>
+
+
+</body>
+
+
+
+
+</html>
